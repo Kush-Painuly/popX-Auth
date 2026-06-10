@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50;
+  font-family: "Rubik", sans-serif;
+}
+
+.input {
+  @apply w-full mt-1 px-3 py-2 border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary;
+}
+
+.h-29rem {
+  height: 29rem;
+}
+
+.text-3xl {
+  font-size: 28px;
+  font-family: "Rubik", sans-serif;
+  color: #1D2226;
+}
+
+.clr-1d {
+  color: #1D2226;
+
+}
+
+.w-188 {
+  max-width: 200px;
+}
+
+.w-232px {
+  width: 250px;
+}
+
+.mt-32 {
+  margin-top: 8rem !important;
+}
